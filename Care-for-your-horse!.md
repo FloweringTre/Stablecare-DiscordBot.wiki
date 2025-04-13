@@ -19,6 +19,9 @@
 ### **Give your horse a treat**  
  /treats
 
+### **Pet your horse**  
+ /petpony
+
 ### **List all your horses**
 /ponylist
 
