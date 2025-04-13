@@ -22,5 +22,5 @@
 ### **List all your horses**
 /ponylist
 
-### *** Swap between your horses**
+### **Swap between your horses**
 /ponyswap - Enter the ID of the horse you want to switch to. Horse IDs are shown in the /ponylist command
