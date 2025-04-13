@@ -1,5 +1,5 @@
 ### **Command to set up the bot**
-In order to set up this bot, the server owner will need to run the '/setup' command.
+In order to set up this bot, the server owner (or someone with administrator level permissions) will need to run the '/setup' command.
 This bot needs the following things to operate correctly.
 
 ### **Moderation Role**
