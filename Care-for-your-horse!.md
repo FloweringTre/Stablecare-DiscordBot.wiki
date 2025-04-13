@@ -2,16 +2,16 @@
  /createapony - Set your new horse\'s name and gender
           
 ### **Check in on your horse and see their stats.**
- /checkonpony\
+ /checkonpony
 
 ### **Improve your horse's hunger stat**  
  /feed 
 
 ### **Improve your horse's thirst stat**  
- /water\ 
+ /water
 
 ### **Improve your horse's cleanliness stat**  
- /groom\ 
+ /groom
 
 ### **Improve your horse's health stat**  
  /vetcare
